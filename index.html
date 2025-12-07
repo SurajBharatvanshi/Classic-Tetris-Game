@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tetris Game By Bharatvanshi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="tetris-container">
+    <div id="game">
+      <canvas id="board" width="240" height="480"></canvas>
+      <div id="info">
+        <div class="panel">
+          <h3>Next</h3>
+          <canvas id="next" width="80" height="80"></canvas>
+        </div>
+        <div class="panel">
+          <h3>Score</h3>
+          <p id="score">0</p>
+        </div>
+        <div class="panel">
+          <h3>Level</h3>
+          <p id="level">1</p>
+        </div>
+        <div class="panel">
+          <h3>Lines</h3>
+          <p id="lines">0</p>
+        </div>
+        <div class="panel" id="highscore-panel">
+          <h3>High Score</h3>
+          <p id="highscore">None</p>
+          <p id=""></p>
+        </div>
+        <button id="startBtn">Start Game</button>
+      </div>
+    </div>
+
+    <div id="gameOverOverlay" class="hidden">
+      <div id="gameOverBox">
+        <h2>Game Over!</h2>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <div id="nameInputContainer" class="hidden">
+          <label for="playerName">Enter your name:</label><br />
+          <input type="text" id="playerName" maxlength="12" autocomplete="off" /><br />
+          <button id="saveScoreBtn">Save Score</button>
+        </div>
+        <button id="restartBtn">Restart Game</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
